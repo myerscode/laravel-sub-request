@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/laravel-sub-request-banner-dark.png">
+  <img alt="laravel-sub-request" src="art/laravel-sub-request-banner-light.png">
+</picture>
+
 # Laravel Sub Request
 > A helper and facade for making internal sub requests to your application API
 
