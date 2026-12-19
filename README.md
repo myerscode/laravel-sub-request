@@ -3,9 +3,6 @@
   <img alt="laravel-sub-request" src="art/laravel-sub-request-banner-light.png">
 </picture>
 
-# Laravel Sub Request
-> A helper and facade for making internal sub requests to your application API
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/laravel-sub-request/v/stable)](https://packagist.org/packages/myerscode/laravel-sub-request)
 [![Total Downloads](https://poser.pugx.org/myerscode/laravel-sub-request/downloads)](https://packagist.org/packages/myerscode/laravel-sub-request)
 [![PHP Version Require](http://poser.pugx.org/myerscode/laravel-sub-request/require/php)](https://packagist.org/packages/myerscode/laravel-sub-request)
